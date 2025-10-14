@@ -3,3 +3,4 @@
 - 2025-10-10: add tests for the allowlist
 - 2025-10-12: add whitelist merkle verification
 - 2025-10-12: improve error handling in deploy script
+- 2025-10-14: optimize tokenURI loop
