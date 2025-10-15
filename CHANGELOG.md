@@ -5,3 +5,4 @@
 - 2025-10-12: improve error handling in deploy script
 - 2025-10-14: optimize tokenURI loop
 - 2025-10-15: fix nonce handling in mint
+- 2025-10-15: fix mint logic edge case
