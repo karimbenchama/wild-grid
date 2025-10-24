@@ -6,3 +6,4 @@
 - 2025-10-14: optimize tokenURI loop
 - 2025-10-15: fix nonce handling in mint
 - 2025-10-15: fix mint logic edge case
+- 2025-10-24: bump dependency versions
