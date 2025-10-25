@@ -8,3 +8,4 @@
 - 2025-10-15: fix mint logic edge case
 - 2025-10-24: bump dependency versions
 - 2025-10-24: add batch mint support
+- 2025-10-25: optimize tokenURI loop
