@@ -11,3 +11,4 @@
 - 2025-10-25: optimize tokenURI loop
 - 2025-10-27: update contract compiler
 - 2025-10-27: improve error handling in deploy script
+- 2025-10-27: improve error handling in deploy script
