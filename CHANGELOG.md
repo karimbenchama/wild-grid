@@ -9,3 +9,4 @@
 - 2025-10-24: bump dependency versions
 - 2025-10-24: add batch mint support
 - 2025-10-25: optimize tokenURI loop
+- 2025-10-27: update contract compiler
